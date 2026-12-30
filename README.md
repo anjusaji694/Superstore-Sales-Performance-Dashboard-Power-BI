@@ -107,16 +107,5 @@ The South region has the lowest sales among the four regions.
 
 The dashboard provides an overview of sales trends and profitability.
 
-Project Files
 
-Power BI dashboard (.pbix)
 
-Dashboard screenshot (.png)
-
-README documentation
-
-Conclusion
-
-This project provided practical experience in data cleaning, data modelling, DAX calculations and interactive data visualisation using Power BI.
-
-It demonstrates how raw sales data can be transformed into meaningful business insights to support data-driven decision-making.
